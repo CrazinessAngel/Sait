@@ -1,0 +1,97 @@
+/* Базовые настройки */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Карточки */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border-radius: 15px;
+    overflow: hidden;
+    border: none;
+    background: #fff;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+}
+
+/* =========================================
+   ЖЕСТКИЕ ПРАВИЛА ДЛЯ ВСЕХ ФОТОГРАФИЙ
+   ========================================= */
+.product-img-wrapper {
+    height: 220px !important;
+    width: 100% !important;
+    overflow: hidden !important;
+    position: relative;
+    background-color: #f8f9fa;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-img-wrapper img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    transition: transform 0.4s ease;
+}
+
+.card:hover .product-img-wrapper img {
+    transform: scale(1.05);
+}
+
+/* Заглушка, если нет фото */
+.product-img-placeholder {
+    color: #adb5bd;
+    font-size: 3.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: 100%;
+}
+.product-img-placeholder small {
+    font-size: 0.9rem;
+    color: #6c757d;
+    margin-top: 5px;
+}
+
+/* Плитки категорий на главной */
+.category-tile {
+    background-color: #ffffff !important;
+    border-radius: 15px;
+    padding: 20px 15px;
+    text-align: center;
+    text-decoration: none !important;
+    color: #333333 !important;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #e9ecef;
+    height: 100%;
+}
+.category-tile:hover {
+    background-color: #fff3cd !important;
+    color: #d39e00 !important;
+    transform: translateY(-5px);
+}
+.category-icon { font-size: 40px; margin-bottom: 10px; display: block; }
+.category-title { font-size: 1.1rem; font-weight: 600; margin: 0; }
+
+/* Кнопки */
+.btn-success {
+    background-color: #28a745;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-weight: 500;
+}
+.btn-success:hover {
+    background-color: #218838;
+}
